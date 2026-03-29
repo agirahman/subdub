@@ -1,6 +1,6 @@
 import express from "express";
 import { PORT, NODE_ENV } from "./config/env.js"
-import apiRoutes from "./routes/index.js"
+import apiRoutes from "./src/routes/index.js"
 
 const app = express()
 

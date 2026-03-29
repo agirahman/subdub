@@ -8,7 +8,7 @@ app.get("/", (req, res) => {
 })
 
 app.listen(PORT, () => {
-    console.log(`server is running on ${NODE_ENV} mode at https://localhost:${PORT}`)
+    console.log(`server is running on ${NODE_ENV} mode at http://localhost:${PORT}`)
 }) 
 
 export default app
